@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+outputs/
+*.zip
+*.parquet
+*.part
+*.ranged
+work/raw_*
+work/weather_avail_*
+work/asos_source_*
+work/tlc_*_availability.tmp
