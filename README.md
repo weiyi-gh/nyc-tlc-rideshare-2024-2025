@@ -1,11 +1,19 @@
 # 纽约网约车订单研究 2024–2025
 
+## A 组试跑样本
+
+**[下载 A 组统一订单样本（ZIP，约 26 MB）](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases/download/a-sample-pilot-v1/nyc-tlc-a-sample-pilot-v1.zip)**
+
+供组员处理和分析使用。覆盖 2024—2025 年共 24 个月，含 483,060 条抽中订单，其中 474,716 条通过 A 组初筛。解压后先看 `README.md`，逐单样本在 `trip_sample.parquet` 中。[查看 A 组发布说明](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases/tag/a-sample-pilot-v1)
+
+## 原始数据
+
 研究窗口为纽约当地时间 2024 年 1 月至 2025 年 12 月。
 原始数据覆盖 TLC 的 24 个月度订单表，共 483,060,132 条记录，以及四站的 81,409 条 ASOS 天气观测、出租车分区和联邦节假日日历。
 
-数据分包见 [Releases](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases) 中的 data-2024-2025。订单按季度提供，每包三个月。下载所需文件后解压到同一位置，保留共同的顶层目录即可使用 Excel 目录中的文件链接。
+数据分包见 [原始数据发布页](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases/tag/data-2024-2025)。订单按季度提供，每包三个月。下载所需文件后解压到同一位置，保留共同的顶层目录即可使用 Excel 目录中的文件链接。
 
-## 数据清单
+### 原始数据清单
 
 | 发布文件 | 内容 | 大小 |
 | --- | --- | ---: |
@@ -23,7 +31,7 @@
 | data-catalog-and-dictionary.zip | Excel 数据目录与字段说明 | 0.06 MB |
 | data-extraction-source.zip | 数据提取源码和说明 | 0.03 MB |
 
-文件记录数和来源可在数据目录中查看。[文件校验值](SHA256SUMS.txt) 及 [机器可读清单](data-manifest.csv) 对应 Release 的每个附件。
+文件记录数和来源可在数据目录中查看。[文件校验值](SHA256SUMS.txt) 及 [机器可读清单](data-manifest.csv) 对应原始数据发布页的附件。
 
 ## 提取与复现
 
