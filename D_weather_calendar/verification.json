@@ -1,0 +1,16 @@
+{
+  "sample_version": "pilot_v1_0p1pct",
+  "orders_a_c_d": 483060,
+  "unique_sample_ids": 483060,
+  "c_scope_orders": 450011,
+  "c_scope_wait_valid_orders": 445557,
+  "c_utc_and_wait_recalculated": true,
+  "months_in_coverage": 24,
+  "weather_source_rows": 81409,
+  "weather_distinct_station_time_rows": 81409,
+  "zone_count": 263,
+  "unique_federal_holiday_dates": 22,
+  "all_orders_weather_matched": 482071,
+  "max_lag_minutes": 60.0,
+  "latest_eligible_reports_independently_checked": true
+}

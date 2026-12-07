@@ -6,6 +6,10 @@
 
 供组员处理和分析使用。覆盖 2024—2025 年共 24 个月，含 483,060 条抽中订单，其中 474,716 条通过 A 组初筛。解压后先看 `README.md`，逐单样本在 `trip_sample.parquet` 中。[查看 A 组发布说明](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases/tag/a-sample-pilot-v1)
 
+## D 组天气与节假日
+
+基于 A 组统一样本和 C 组时空表。交付 483,060 条逐单天气与节假日匹配记录、月度匹配率、等待时间比较、图表和复现代码。[查看 D 组报告](D_weather_calendar/README.md) · [下载 D 组完整 ZIP](https://github.com/weiyi-gh/nyc-tlc-rideshare-2024-2025/releases/download/d-weather-calendar-v1/D_weather_calendar_v1.zip)
+
 ## 原始数据
 
 研究窗口为纽约当地时间 2024 年 1 月至 2025 年 12 月。
